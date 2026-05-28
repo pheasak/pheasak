@@ -40,8 +40,6 @@ fields_of_interests:
     "Flutter",
     "Mobile Development",
     "Firebase",
-    "UI/UX",
-    "Backend"
   ]
 
 currently_learning:
