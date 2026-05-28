@@ -25,15 +25,13 @@
 # 🚀 About Me
 
 ```yaml
-name: Your Name
+name: Ros Rithsakphea
 located_in: Cambodia
 current_job: Flutter Developer
 education:
   [
     "Computer Science Student"
   ]
-
-company: Your Company
 
 fields_of_interests:
   [
