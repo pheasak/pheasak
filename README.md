@@ -47,8 +47,7 @@ fields_of_interests:
 currently_learning:
   [
     "Clean Architecture",
-    "NodeJS",
-    "System Design"
+    "Kotlin"
   ]
 
 2025_goals:
